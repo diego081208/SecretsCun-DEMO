@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBSIDIANA — Fine Dining Cancún | Premium DEMO Website by SecretsCun</title>
+<meta name="description" content="Obsidiana es una experiencia gastronómica ficticia creada como demostración de diseño y desarrollo web premium. Cocina de autor, ambiente exclusivo y una estética digna de los mejores restaurantes del mundo.">
+<meta name="theme-color" content="#0a0d0b">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Obsidiana — Premium DEMO">
+<meta property="og:title" content="OBSIDIANA | Fine Dining Cancún — Premium DEMO Website">
+<meta property="og:description" content="Demostración de landing page premium para restaurante de lujo. Diseño, animaciones y arquitectura front-end por SecretsCun.">
+<meta property="og:image" content="hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OBSIDIANA | Fine Dining Cancún — Premium DEMO Website">
+<meta name="twitter:description" content="Demostración de landing page premium para restaurante de lujo, por SecretsCun.">
+<meta name="twitter:image" content="hero.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.85em' font-size='90'%3E%E2%97%86%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Obsidiana (Demo Ficticio)",
+  "description": "Proyecto demostrativo de diseño web. Este restaurante es ficticio y no opera comercialmente.",
+  "image": "hero.jpg",
+  "servesCuisine": "Contemporánea de Autor",
+  "priceRange": "$$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cancún",
+    "addressRegion": "Quintana Roo",
+    "addressCountry": "MX"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a href="#hero" class="logo">
+      <span class="logo__name">Obsidiana</span>
+      <span class="logo__tagline">Fine Dining · Cancún</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#experiencia" class="nav-link">Experiencia</a>
+      <a href="#galeria" class="nav-link">Galería</a>
+      <a href="#menu" class="nav-link">Menú</a>
+      <a href="#ambiente" class="nav-link">Ambiente</a>
+      <a href="#resenas" class="nav-link">Reseñas</a>
+      <a href="#ubicacion" class="nav-link">Ubicación</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#contacto" class="btn btn--primary btn--sm header-cta">Reservar</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil">
+    <a href="#experiencia" class="mobile-nav__link">Experiencia</a>
+    <a href="#galeria" class="mobile-nav__link">Galería</a>
+    <a href="#menu" class="mobile-nav__link">Menú</a>
+    <a href="#ambiente" class="mobile-nav__link">Ambiente</a>
+    <a href="#resenas" class="mobile-nav__link">Reseñas</a>
+    <a href="#ubicacion" class="mobile-nav__link">Ubicación</a>
+    <a href="#contacto" class="btn btn--primary mobile-nav__cta">Reservar Mesa</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__media">
+      <img src="city-view.jpg" alt="Vista nocturna desde el rooftop de Obsidiana sobre el skyline y un monumento iluminado, con cóctel y tacos gourmet en primer plano" class="hero__img">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__particles" id="hero-particles" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <p class="hero__tag"><span class="hero__tag-dot" aria-hidden="true">&#9670;</span> Cocina de Autor &middot; Cancún <span class="hero__tag-dot" aria-hidden="true">&#9670;</span></p>
+
+      <h1 class="hero__title">
+        <span class="hero__title-line">Obsidiana</span>
+        <span class="hero__title-line">Alta cocina, sin límites</span>
+      </h1>
+
+      <p class="hero__subtitle">Una mesa reservada para quienes ya lo tienen todo. Sabor, altura y una vista que no se olvida.</p>
+
+      <div class="hero__actions">
+        <a href="#contacto" class="btn btn--primary">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .56 3.5 1 1 0 0 1-.25 1Z"/></svg>
+          Reservar Ahora
+        </a>
+        <a href="#experiencia" class="btn btn--outline">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg>
+          Descubrir Obsidiana
+        </a>
+      </div>
+    </div>
+
+    <a href="#experiencia" class="hero__scroll" aria-label="Desplázate para ver más">
+      <span>Scroll</span>
+      <svg class="icon hero__scroll-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <!-- ===== EXPERIENCIA ===== -->
+  <section class="experience" id="experiencia">
+    <div class="container experience__grid">
+      <div class="experience__text" data-reveal="up">
+        <p class="section__eyebrow">Nuestra Experiencia</p>
+        <h2 class="section__title">Cenar aquí es un <em>estatus</em>, no una comida</h2>
+        <p class="experience__paragraph">A 180 metros sobre la ciudad, Obsidiana reinterpreta la alta cocina con ingredientes de temporada, técnicas de vanguardia y un servicio pensado para quienes no aceptan lo ordinario.</p>
+        <p class="experience__paragraph">Cada detalle —desde la vajilla hasta la temperatura del vino— responde a un mismo propósito: hacer que la velada se sienta irrepetible.</p>
+
+        <div class="experience__stats">
+          <div class="stat">
+            <p class="stat__num"><span class="count-up" data-count-to="12">0</span>+</p>
+            <p class="stat__label">Platillos de autor</p>
+          </div>
+          <div class="stat">
+            <p class="stat__num"><span class="count-up" data-count-to="3">0</span></p>
+            <p class="stat__label">Ambientes exclusivos</p>
+          </div>
+          <div class="stat">
+            <p class="stat__num"><span class="count-up" data-count-to="98">0</span>%</p>
+            <p class="stat__label">Huéspedes que regresan</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="experience__media" data-reveal="scale">
+        <div class="experience__frame">
+          <img src="skyline-restaurant.jpg" alt="Salón principal de Obsidiana con ventanales de piso a techo, luces colgantes doradas y vista panorámica de la ciudad" loading="lazy">
+        </div>
+        <div class="experience__badge">
+          <p class="experience__badge-title">Vista 360&deg;</p>
+          <p class="experience__badge-sub">Skyline &amp; Atardecer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider"></div></div>
+
+  <!-- ===== GALERÍA PREMIUM ===== -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <div class="gallery__head" data-reveal="up">
+        <p class="section__eyebrow">Galería Premium</p>
+        <h2 class="section__title">Cada rincón, una escena</h2>
+        <p class="section__subtitle">Un recorrido visual por los ambientes que conviven bajo un mismo techo.</p>
+      </div>
+
+      <div class="masonry" id="masonry">
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="city-view.jpg" data-caption="Rooftop Nocturno">
+          <img src="city-view.jpg" alt="Vista nocturna del rooftop con cóctel, tacos gourmet y el skyline iluminado de fondo" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Rooftop Nocturno<span class="masonry-item__tag">Vista &amp; Coctelería</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="dining-room.jpg" data-caption="Salón Principal">
+          <img src="dining-room.jpg" alt="Salón principal de Obsidiana con mesas de madera, banquetas y luces cálidas colgantes" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Salón Principal<span class="masonry-item__tag">Ambiente Cálido</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="hero.jpg" data-caption="Terraza al Atardecer">
+          <img src="hero.jpg" alt="Terraza techada de Obsidiana con vista a un monumento histórico durante el día" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Terraza al Atardecer<span class="masonry-item__tag">Al Aire Libre</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="luxury-interior.jpg" data-caption="Salón Imperial">
+          <img src="luxury-interior.jpg" alt="Salón imperial con esculturas clásicas, sillas rojas y pisos de mosaico ornamentado" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Salón Imperial<span class="masonry-item__tag">Herencia &amp; Arte</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="premium-dining.jpg" data-caption="Comedor Íntimo">
+          <img src="premium-dining.jpg" alt="Comedor íntimo con grandes lámparas de mimbre colgantes y luz cálida tenue" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Comedor Íntimo<span class="masonry-item__tag">Luz &amp; Sombra</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="private-dining.jpg" data-caption="Sala Privada">
+          <img src="private-dining.jpg" alt="Sala privada en tonos rojos con candelabro, mesa larga y vista a la ciudad" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Sala Privada<span class="masonry-item__tag">Eventos Exclusivos</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="rooftop.jpg" data-caption="Rooftop Lounge">
+          <img src="rooftop.jpg" alt="Rooftop lounge con pérgola de madera, cojines pastel y vista a un monumento durante el día" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Rooftop Lounge<span class="masonry-item__tag">Día &amp; Brisa</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="skyline-restaurant.jpg" data-caption="Vista Panorámica">
+          <img src="skyline-restaurant.jpg" alt="Comedor con ventanales de piso a techo y luces colgantes doradas sobre la ciudad" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Vista Panorámica<span class="masonry-item__tag">Ventanales</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="tropical-lounge.jpg" data-caption="Jardín Tropical">
+          <img src="tropical-lounge.jpg" alt="Salón con jardín colgante tropical, follaje frondoso y mural artístico" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Jardín Tropical<span class="masonry-item__tag">Naturaleza Viva</span></span></figcaption>
+        </figure>
+
+        <figure class="masonry-item" data-reveal="fade" data-lightbox data-full="vip-booths.jpg" data-caption="Reservados VIP">
+          <img src="vip-booths.jpg" alt="Reservados VIP con paneles dorados decorativos y booths de piel" loading="lazy">
+          <figcaption class="masonry-item__overlay"><span class="masonry-item__cap">Reservados VIP<span class="masonry-item__tag">Privacidad Total</span></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENÚ DEGUSTACIÓN ===== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="menu__head" data-reveal="up">
+        <p class="section__eyebrow">Menú Degustación</p>
+        <h2 class="section__title">Una carta pensada para <em>sorprender</em></h2>
+        <p class="section__subtitle">Selección ficticia con fines demostrativos. Ingredientes de temporada, técnica contemporánea y presentaciones de autor.</p>
+      </div>
+
+      <div class="menu__tabs" role="tablist" aria-label="Categorías del menú">
+        <button class="menu__tab is-active" data-tab="entradas" role="tab" aria-selected="true">Entradas</button>
+        <button class="menu__tab" data-tab="mariscos" role="tab" aria-selected="false">Mariscos</button>
+        <button class="menu__tab" data-tab="carnes" role="tab" aria-selected="false">Carnes Premium</button>
+        <button class="menu__tab" data-tab="pastas" role="tab" aria-selected="false">Pastas</button>
+        <button class="menu__tab" data-tab="postres" role="tab" aria-selected="false">Postres</button>
+        <button class="menu__tab" data-tab="cocteles" role="tab" aria-selected="false">Cócteles</button>
+        <button class="menu__tab" data-tab="vinos" role="tab" aria-selected="false">Vinos</button>
+      </div>
+
+      <div class="menu__panel is-active" data-panel="entradas">
+        <div class="menu__grid">
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Tartar de Atún Rojo al Yuzu</h3><span class="menu__dish-price">$28</span></div>
+            <p class="menu__dish-desc">Atún de aleta azul, aire de yuzu, aguacate ahumado y tuile de tinta de calamar.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Carpaccio de Res Ahumado</h3><span class="menu__dish-price">$24</span></div>
+            <p class="menu__dish-desc">Res madurada 21 días, alcaparras fritas, parmesano 36 meses y aceite de trufa negra.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Croquetas de Langosta Trufada</h3><span class="menu__dish-price">$26</span></div>
+            <p class="menu__dish-desc">Bechamel de langosta, trufa de temporada y alioli de azafrán.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Ceviche Verde de Kampachi</h3><span class="menu__dish-price">$27</span></div>
+            <p class="menu__dish-desc">Kampachi, leche de tigre de albahaca, jalapeño y flor de sal.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" data-panel="mariscos">
+        <div class="menu__grid">
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Langosta Rostizada al Carbón</h3><span class="menu__dish-price">$68</span></div>
+            <p class="menu__dish-desc">Langosta entera, mantequilla de hierbas finas y puré de coliflor asada.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Pulpo a las Brasas</h3><span class="menu__dish-price">$42</span></div>
+            <p class="menu__dish-desc">Pulpo español, puré de camote ahumado y polvo de aceituna negra.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Camarones Jumbo al Mezcal</h3><span class="menu__dish-price">$46</span></div>
+            <p class="menu__dish-desc">Camarones flameados en mezcal artesanal con mantequilla de chile pasilla.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Risotto Negro de Calamar</h3><span class="menu__dish-price">$38</span></div>
+            <p class="menu__dish-desc">Arroz carnaroli, tinta de calamar, calamar baby y polvo de limón.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" data-panel="carnes">
+        <div class="menu__grid">
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Wagyu A5 al Carbón</h3><span class="menu__dish-price">$145</span></div>
+            <p class="menu__dish-desc">Corte Wagyu A5 importado, sal de Maldon ahumada y jus de res 48 horas.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Costilla de Cordero</h3><span class="menu__dish-price">$58</span></div>
+            <p class="menu__dish-desc">Cordero glaseado, reducción de vino tinto y puré de berenjena ahumada.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Filete Obsidiana</h3><span class="menu__dish-price">$92</span></div>
+            <p class="menu__dish-desc">Filete de res, medallón de foie gras y salsa de oporto añejo.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Short Rib 48 Horas</h3><span class="menu__dish-price">$54</span></div>
+            <p class="menu__dish-desc">Cocción lenta 48 horas, glaseado de tamarindo y polenta cremosa.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" data-panel="pastas">
+        <div class="menu__grid">
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Tagliatelle de Trufa Negra</h3><span class="menu__dish-price">$36</span></div>
+            <p class="menu__dish-desc">Pasta fresca al huevo, mantequilla noisette y trufa negra de temporada.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Ravioles de Langosta al Azafrán</h3><span class="menu__dish-price">$40</span></div>
+            <p class="menu__dish-desc">Relleno de langosta, salsa de azafrán y ralladura de limón amalfi.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Risotto de Hongos Silvestres</h3><span class="menu__dish-price">$32</span></div>
+            <p class="menu__dish-desc">Arroz carnaroli, mezcla de hongos silvestres y parmesano añejo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" data-panel="postres">
+        <div class="menu__grid">
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Esfera de Chocolate Amazónico</h3><span class="menu__dish-price">$22</span></div>
+            <p class="menu__dish-desc">Chocolate 70%, praliné de avellana y helado de vainilla de Papantla.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Soufflé de Maracuyá</h3><span class="menu__dish-price">$20</span></div>
+            <p class="menu__dish-desc">Soufflé caliente, coulis de maracuyá y helado de coco tostado.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Coco Nitro con Ron Añejo</h3><span class="menu__dish-price">$24</span></div>
+            <p class="menu__dish-desc">Nitro helado de coco elaborado en mesa, con reducción de ron añejo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" data-panel="cocteles">
+        <div class="menu__grid">
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Obsidiana Sour</h3><span class="menu__dish-price">$22</span></div>
+            <p class="menu__dish-desc">Whisky ahumado, clara de huevo, limón amarillo y bitters de cacao.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Jade Esmeralda</h3><span class="menu__dish-price">$20</span></div>
+            <p class="menu__dish-desc">Mezcal artesanal, albahaca fresca, lima y jarabe de agave.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Ámbar Negroni</h3><span class="menu__dish-price">$21</span></div>
+            <p class="menu__dish-desc">Ginebra premium, vermut dorado y amaro de naranja quemada.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel" data-panel="vinos">
+        <div class="menu__grid">
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Malbec Reserva Privada</h3><span class="menu__dish-price">$24</span></div>
+            <p class="menu__dish-desc">Copa &middot; Notas de mora, vainilla y roble francés.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Champagne Grand Cru</h3><span class="menu__dish-price">$48</span></div>
+            <p class="menu__dish-desc">Copa &middot; Burbuja fina, cítricos y notas de brioche tostado.</p>
+          </div>
+          <div class="menu__dish" data-reveal="up">
+            <div class="menu__dish-row"><h3 class="menu__dish-name">Tinto Ribera Selección Obsidiana</h3><span class="menu__dish-price">$32</span></div>
+            <p class="menu__dish-desc">Copa &middot; Cuerpo intenso, taninos suaves y final especiado.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHEF'S SELECTION ===== -->
+  <section class="chef" id="chefs-selection">
+    <div class="container">
+      <div class="gallery__head" data-reveal="up">
+        <p class="section__eyebrow">Chef&rsquo;s Selection</p>
+        <h2 class="section__title">Tres formas de vivir Obsidiana</h2>
+      </div>
+
+      <div class="chef__grid">
+        <article class="chef-card" data-reveal="up">
+          <img src="premium-dining.jpg" alt="Comedor íntimo con lámparas de mimbre colgantes, elegido como experiencia Íntima" loading="lazy">
+          <div class="chef-card__scrim"></div>
+          <div class="chef-card__body">
+            <p class="chef-card__num">Íntimo</p>
+            <h3 class="chef-card__title">La Barra del Chef</h3>
+            <p class="chef-card__desc">Asientos limitados frente a la cocina abierta, con maridaje narrado platillo a platillo.</p>
+          </div>
+        </article>
+
+        <article class="chef-card" data-reveal="up">
+          <img src="private-dining.jpg" alt="Sala privada en tonos rojos con candelabro y vista a la ciudad, elegida como experiencia Exclusiva" loading="lazy">
+          <div class="chef-card__scrim"></div>
+          <div class="chef-card__body">
+            <p class="chef-card__num">Exclusivo</p>
+            <h3 class="chef-card__title">El Salón Privado</h3>
+            <p class="chef-card__desc">Un espacio cerrado para grupos reducidos, celebraciones y decisiones que no se anuncian.</p>
+          </div>
+        </article>
+
+        <article class="chef-card" data-reveal="up">
+          <img src="vip-booths.jpg" alt="Reservados VIP con paneles dorados decorativos, elegidos como experiencia Reservada" loading="lazy">
+          <div class="chef-card__scrim"></div>
+          <div class="chef-card__body">
+            <p class="chef-card__num">Reservado</p>
+            <h3 class="chef-card__title">Los Booths VIP</h3>
+            <p class="chef-card__desc">Privacidad dentro del salón principal, pensada para quienes prefieren ver sin ser vistos.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AMBIENTE EXCLUSIVO ===== -->
+  <section class="ambiance" id="ambiente">
+    <div class="container">
+      <div class="gallery__head" data-reveal="up">
+        <p class="section__eyebrow">Ambiente Exclusivo</p>
+        <h2 class="section__title">Dos mundos, una misma noche</h2>
+      </div>
+
+      <div class="ambiance__row">
+        <div class="ambiance__media" data-reveal="left">
+          <img src="tropical-lounge.jpg" alt="Salón con jardín colgante tropical, follaje frondoso y mural artístico" loading="lazy">
+        </div>
+        <div class="ambiance__text" data-reveal="right">
+          <p class="ambiance__num"><em>Ambiente I</em></p>
+          <h3 class="ambiance__title">El Jardín Suspendido</h3>
+          <p class="ambiance__desc">Follaje que cae del techo, luz cálida filtrada y un mural que convierte la cena en una escena. Aquí el trópico se vuelve lujo.</p>
+          <ul class="ambiance__list">
+            <li>Vegetación viva curada por diseñadores paisajistas</li>
+            <li>Iluminación cálida regulable por mesa</li>
+            <li>Ideal para veladas íntimas y celebraciones</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ambiance__row">
+        <div class="ambiance__media" data-reveal="right">
+          <img src="luxury-interior.jpg" alt="Salón imperial con esculturas clásicas, sillas rojas y pisos de mosaico ornamentado" loading="lazy">
+        </div>
+        <div class="ambiance__text" data-reveal="left">
+          <p class="ambiance__num"><em>Ambiente II</em></p>
+          <h3 class="ambiance__title">El Salón Imperial</h3>
+          <p class="ambiance__desc">Mármol, escultura y mosaico en cada superficie. Un guiño a los grandes salones europeos, reinterpretado para el Caribe mexicano.</p>
+          <ul class="ambiance__list">
+            <li>Piezas de arte curadas en cada rincón</li>
+            <li>Servicio de mesa a cargo de maître dedicado</li>
+            <li>Reservado para grupos de hasta 40 invitados</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESEÑAS ===== -->
+  <section class="reviews" id="resenas">
+    <div class="container">
+      <div class="gallery__head" data-reveal="up">
+        <p class="section__eyebrow">Reseñas</p>
+        <h2 class="section__title">Lo que dicen nuestros huéspedes</h2>
+        <p class="section__subtitle">Testimonios ficticios, creados únicamente con fines demostrativos.</p>
+      </div>
+
+      <ul class="reviews__grid" role="list">
+        <li class="review-card" data-reveal="up">
+          <div class="review-card__stars" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+          </div>
+          <blockquote class="review-card__quote">Una velada que se sintió como un evento privado, no como una cena más. El servicio anticipa cada detalle.</blockquote>
+          <p class="review-card__author">&mdash; A. Villanueva</p>
+        </li>
+
+        <li class="review-card" data-reveal="up">
+          <div class="review-card__stars" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+          </div>
+          <blockquote class="review-card__quote">El salón privado es perfecto para cerrar negocios sin interrupciones. Vista, discreción y una carta impecable.</blockquote>
+          <p class="review-card__author">&mdash; R. Fontaine</p>
+        </li>
+
+        <li class="review-card" data-reveal="up">
+          <div class="review-card__stars" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8-6.3 3.8 1.7-7-5.4-4.7 7.1-.6z"/></svg>
+          </div>
+          <blockquote class="review-card__quote">El jardín suspendido es el rincón más fotografiado de Cancún por una razón. Una escenografía real, no un decorado.</blockquote>
+          <p class="review-card__author">&mdash; C. Medina</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== UBICACIÓN ===== -->
+  <section class="location" id="ubicacion">
+    <div class="container location__grid">
+      <div class="location__details" data-reveal="up">
+        <p class="section__eyebrow">Ubicación</p>
+        <h2 class="section__title">Un rincón exclusivo de Cancún</h2>
+        <p class="section__subtitle">Zona Hotelera, con vista privilegiada al mar Caribe y la laguna.</p>
+
+        <p class="location__note">Esta ubicación pertenece únicamente a la DEMO. Obsidiana es un restaurante ficticio creado con fines de portafolio; el mapa muestra una vista general de la zona, no una dirección real.</p>
+
+        <dl class="location__info">
+          <div class="location__info-row">
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 22s7-4.5 7-11a7 7 0 0 0-14 0c0 6.5 7 11 7 11Z"/><circle cx="12" cy="11" r="2.5"/></svg>
+              <span class="sr-only">Zona</span>
+            </dt>
+            <dd>Zona Hotelera, Cancún, Quintana Roo, México</dd>
+          </div>
+          <div class="location__info-row">
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              <span class="sr-only">Horario</span>
+            </dt>
+            <dd>Martes a Domingo &middot; 6:00 PM &ndash; 1:00 AM<br>Lunes cerrado</dd>
+          </div>
+          <div class="location__info-row">
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg>
+              <span class="sr-only">Vestimenta</span>
+            </dt>
+            <dd>Código de vestimenta: elegante casual</dd>
+          </div>
+        </dl>
+
+        <div class="location__actions">
+          <a href="https://maps.google.com" class="btn btn--outline" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 3 3 10.5l7.5 3M21 3l-7.5 18-3-7.5M21 3 10.5 13.5"/></svg>
+            Abrir en Google Maps
+          </a>
+        </div>
+      </div>
+
+      <div class="location__map" data-reveal="scale">
+        <iframe
+          src="https://www.google.com/maps?q=Canc%C3%BAn,+Quintana+Roo&output=embed"
+          title="Vista general de la zona de Cancún (referencia únicamente, no es una ubicación real)"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+        <div class="location__map-scrim"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION CTA (banner) ===== -->
+  <section class="reservation">
+    <div class="reservation__media">
+      <img src="rooftop.jpg" alt="Rooftop lounge con pérgola de madera y vista panorámica durante el día" loading="lazy">
+      <div class="reservation__overlay"></div>
+    </div>
+    <div class="reservation__content" data-reveal="up">
+      <h2 class="reservation__title">
+        <span>Tu mesa</span>
+        <span>te está esperando</span>
+      </h2>
+      <p class="reservation__subtitle">Los espacios en Obsidiana son limitados por diseño. Reserva con anticipación y asegura tu noche.</p>
+      <a href="#contacto" class="btn btn--primary">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .56 3.5 1 1 0 0 1-.25 1Z"/></svg>
+        Reservar Ahora
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="contact" id="contacto">
+    <div class="container contact__grid">
+      <div class="contact__text" data-reveal="left">
+        <p class="section__eyebrow">Contacto</p>
+        <h2 class="section__title">Cuéntanos sobre tu velada</h2>
+        <p class="section__subtitle">Completa el formulario y nuestro equipo de anfitriones se pondrá en contacto para confirmar tu reservación.</p>
+
+        <dl class="location__info" style="margin-top:2.4rem;">
+          <div class="location__info-row">
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .56 3.5 1 1 0 0 1-.25 1Z"/></svg>
+              <span class="sr-only">Teléfono</span>
+            </dt>
+            <dd>+52 998 000 0000 <em>(número demostrativo)</em></dd>
+          </div>
+          <div class="location__info-row">
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span class="sr-only">Correo</span>
+            </dt>
+            <dd>reservas@obsidiana-demo.com <em>(correo demostrativo)</em></dd>
+          </div>
+        </dl>
+      </div>
+
+      <form class="contact-form" id="reservation-form" data-reveal="right">
+        <div class="form-row">
+          <label for="name">Nombre completo</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+        </div>
+        <div class="form-row">
+          <label for="date">Fecha deseada</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="form-row">
+          <label for="guests">Número de invitados</label>
+          <input type="number" id="guests" name="guests" min="1" max="40" placeholder="2" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" placeholder="Cuéntanos si es una ocasión especial"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary">
+          Enviar Solicitud
+        </button>
+        <p class="contact-form__note" id="form-note">Formulario de demostración &mdash; no se procesan reservaciones reales.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="footer__name">Obsidiana</span>
+      <span class="footer__tagline">Fine Dining &middot; Cancún, México</span>
+    </div>
+
+    <nav class="footer__nav" aria-label="Navegación de pie de página">
+      <a href="#experiencia">Experiencia</a>
+      <a href="#galeria">Galería</a>
+      <a href="#menu">Menú</a>
+      <a href="#ambiente">Ambiente</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="footer__meta">
+      <p class="footer__copy">&copy; 2026 Obsidiana &middot; Restaurante ficticio, proyecto DEMO</p>
+      <p class="footer__credit">Premium DEMO Website &middot; Designed &amp; Developed by SecretsCun</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating actions -->
+<div class="floating-actions">
+  <a href="#" class="fab fab--whatsapp" aria-label="Abrir WhatsApp (demostrativo)">
+    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.44 5.13L2 22l5.13-1.5a9.9 9.9 0 0 0 4.91 1.3h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.05c-.24.68-1.2 1.25-1.98 1.42-.53.11-1.22.2-3.55-.76-2.98-1.23-4.9-4.2-5.05-4.4-.15-.2-1.2-1.6-1.2-3.05s.75-2.17 1.02-2.47c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.81 2.02.88 2.17.07.15.11.32.02.51-.09.19-.14.31-.28.48-.14.16-.29.36-.42.48-.14.13-.28.28-.13.55.16.26.7 1.16 1.51 1.88 1.04.93 1.91 1.22 2.18 1.36.27.13.42.11.58-.07.16-.18.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.55.73 1.82.86.27.13.44.2.51.31.07.11.07.63-.17 1.32Z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/secretscungroup/" class="fab fab--instagram" target="_blank" rel="noopener" aria-label="Abrir Instagram de SecretsCun en una nueva pestaña">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+  </a>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+  <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Cerrar imagen">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <img class="lightbox__img" id="lightbox-img" src="" alt="">
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
